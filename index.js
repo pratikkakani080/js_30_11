@@ -36,6 +36,9 @@ const str = 'limdi game gadi mali'
 const obj = { key: 'value' }
 Object.assign(obj, { name: 'pratik' })
 // console.log(obj);
+const { key, name: test } = obj
+// console.log(key, test);
+
 // console.log(Object.keys(obj))
 // console.log(Object.values(obj))
 // console.log(Object.entries(obj))
@@ -80,12 +83,15 @@ const arrOfNum = [4,5,67, [555, 666, [777, [888]]], 7,5,3].flat(3)
 // console.log(arrOfNum);
 // console.log(arrOfNum.indexOf(888));
 // console.log(arrOfNum.includes(8888));
-// console.log(arrOfNum.find((el, i, arr) => i > 3));
+// console.log(arrOfNum.find((el, i, arr) => el > 100));
 // console.log(arrOfNum.findIndex((el, i, arr) => {
 //     console.log(el, i, arr);
 //  return el === 666
 // }));
 const arrOfStr = ['a', 'b', 'aa', 'bb']
+// const [str1, str2, ...rest] = arrOfStr
+// console.log(str1, str2, rest, arrOfStr);
+
 // console.log(arrOfNum.toSorted((a, b) => b - a));
 // console.log(arrOfNum);
 // console.log(arrOfNum.reverse());
@@ -98,7 +104,28 @@ const arrOfStr = ['a', 'b', 'aa', 'bb']
 // console.log(Math.max(23,45,45657,3,2342,4,56,456,567,45,3,2342,4));
 // console.log(Math.sqrt(64));
 // console.log(Math.pow(2, 6));
+let a = []
+// let aa = arrOfNum.forEach((el, i, arr) => {
+//     console.log(el, i, arr);
+//     a.push(el * 2)
+// })
+// console.log(aa);
 
+// let aaa = arrOfNum.map((el, i, arr) => el * 2);
+// console.log(aaa);
+
+// let filArr = arrOfNum.filter((el, i, arr) => el > 100)
+// console.log(filArr);
+
+// console.log(arrOfNum.every((el) => el < 1000));
+// console.log(arrOfNum.some((el) => el > 100));
+// console.log(Array.from(10));
+// console.log(arrOfNum);
+
+// console.log(arrOfNum.reduce((accumulator, currentValue) => {
+//     console.log(accumulator, currentValue);
+//     return accumulator + currentValue
+// }, 0))
 
 
 
